@@ -1,4 +1,4 @@
-// CAMBIO DIGITALIZACIÓN
+// CAMBIO DIGITALIZACIÓN HECHO
 
 #include <SPI.h>
 #include <RadioLib.h>
