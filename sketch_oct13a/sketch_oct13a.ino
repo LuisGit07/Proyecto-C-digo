@@ -1,3 +1,5 @@
+// CAMBIO DIGITALIZACIÓN
+
 #include <SPI.h>
 #include <RadioLib.h>
 #include <Wire.h>
